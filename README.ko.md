@@ -7,8 +7,8 @@
 VinylWatch는 Wear OS 시계(Galaxy Watch Ultra)를 작은 턴테이블로 바꿔 줍니다. 레코드는 음악에 맞춰 돌고, 톤암은 트랙의 현재 위치를 보여 주며, 진짜 턴테이블처럼 손가락으로 디스크를 스크래치할 수 있습니다.
 
 <p>
-  <img src="docs/screenshots/screen1.jpg" width="220" alt="라벨에 커버 아트가 있는 레코드">
-  <img src="docs/screenshots/screen2.jpg" width="220" alt="스크래치: 손가락으로 돌린 디스크">
+  <img src="docs/screenshots/screen5.png" width="220" alt="라벨에 커버 아트가 있는 레코드">
+  <img src="docs/screenshots/screen6.png" width="220" alt="스크래치: 손가락으로 돌린 디스크">
 </p>
 
 ## 형태가 디자인을 만든다
@@ -75,6 +75,15 @@ VinylWatch는 Wear OS 시계(Galaxy Watch Ultra)를 작은 턴테이블로 바�
 3. 화면이 꺼진 상태에서 소리가 끊기지 않는지 확인합니다(DEEP 버퍼 ~140ms). CPU가 잠들어 끊긴다면 재생 중 `PARTIAL_WAKE_LOCK`을 추가하세요.
 
 </details>
+
+## 스크린샷
+
+<p>
+  <img src="docs/screenshots/screen1.jpg" width="160">
+  <img src="docs/screenshots/screen2.jpg" width="160">
+  <img src="docs/screenshots/screen3.jpg" width="160">
+  <img src="docs/screenshots/screen4.jpg" width="160">
+</p>
 
 ## 라이선스
 

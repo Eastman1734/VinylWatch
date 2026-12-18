@@ -7,8 +7,8 @@
 VinylWatch превращает Wear OS (Galaxy Watch Ultra) в крошечный проигрыватель: пластинка крутится в такт музыке, тонарм показывает, где вы в треке, а пальцем по диску можно скретчить — как на настоящей вертушке.
 
 <p>
-  <img src="docs/screenshots/screen1.jpg" width="220" alt="Пластинка с обложкой на этикетке">
-  <img src="docs/screenshots/screen2.jpg" width="220" alt="Скретч: диск повернут пальцем">
+  <img src="docs/screenshots/screen5.png" width="220" alt="Пластинка с обложкой на этикетке">
+  <img src="docs/screenshots/screen6.png" width="220" alt="Скретч: диск повернут пальцем">
 </p>
 
 ## Форма рождает дизайн
@@ -75,6 +75,15 @@ VinylWatch превращает Wear OS (Galaxy Watch Ultra) в крошечны
 3. Проверить, нет ли пропусков звука при погашенном экране (буфер DEEP ~140 мс); если CPU засыпает — добавить `PARTIAL_WAKE_LOCK` на время play.
 
 </details>
+
+## Скриншоты
+
+<p>
+  <img src="docs/screenshots/screen1.jpg" width="160">
+  <img src="docs/screenshots/screen2.jpg" width="160">
+  <img src="docs/screenshots/screen3.jpg" width="160">
+  <img src="docs/screenshots/screen4.jpg" width="160">
+</p>
 
 ## Лицензия
 

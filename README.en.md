@@ -7,8 +7,8 @@
 VinylWatch turns a Wear OS watch (Galaxy Watch Ultra) into a tiny turntable: the record spins in time with the music, the tonearm shows where you are in the track, and you can scratch the disc with your finger, just like on a real deck.
 
 <p>
-  <img src="docs/screenshots/screen1.jpg" width="220" alt="Record with cover art on the label">
-  <img src="docs/screenshots/screen2.jpg" width="220" alt="Scratching: the disc turned by a finger">
+  <img src="docs/screenshots/screen5.png" width="220" alt="Record with cover art on the label">
+  <img src="docs/screenshots/screen6.png" width="220" alt="Scratching: the disc turned by a finger">
 </p>
 
 ## Form creates design
@@ -75,6 +75,15 @@ The "Fetch covers" button (Wi-Fi only) looks up missing covers in MusicBrainz an
 3. Check for audio dropouts with the screen off (the DEEP buffer is ~140 ms); if the CPU falls asleep, add a `PARTIAL_WAKE_LOCK` while playing.
 
 </details>
+
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/screen1.jpg" width="160">
+  <img src="docs/screenshots/screen2.jpg" width="160">
+  <img src="docs/screenshots/screen3.jpg" width="160">
+  <img src="docs/screenshots/screen4.jpg" width="160">
+</p>
 
 ## License
 

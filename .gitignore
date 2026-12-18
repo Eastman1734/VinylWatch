@@ -9,3 +9,6 @@ local.properties
 keystore.properties
 *.jks
 *.keystore
+
+photo_*.jpg
+vinyl.zip
